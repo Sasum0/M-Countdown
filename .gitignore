@@ -1,0 +1,23 @@
+# Build output de Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# Logs y temporales del SO
+*.log
+.DS_Store
+Thumbs.db
