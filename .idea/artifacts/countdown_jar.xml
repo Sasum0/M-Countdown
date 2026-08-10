@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="countdown:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/countdown_jar</output-path>
+    <root id="archive" name="countdown.jar">
+      <element id="module-output" name="countdown" />
+    </root>
+  </artifact>
+</component>

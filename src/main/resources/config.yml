@@ -1,0 +1,14 @@
+# Configuracion de Countdown
+
+bossbar:
+  # Colores validos: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  color: BLUE
+  # Estilos validos: SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  style: SOLID
+  # Si es true, la bossbar baja de 100% a 0% junto con el tiempo restante
+  progress: true
+
+# Formato de tiempo mostrado cuando quedan >= 1 hora
+time-format-hours: "HH:mm:ss"
+# Formato de tiempo mostrado cuando queda menos de 1 hora
+time-format-minutes: "mm:ss"

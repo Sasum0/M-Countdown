@@ -1,0 +1,27 @@
+# Mensajes de Countdown
+# Soporta codigos de color de Minecraft (&e) y hex: &#RRGGBB, #RRGGBB, <#RRGGBB>
+# Placeholders disponibles:
+#   {alias} -> el alias del contador (vacio si no se puso)
+#   {time}  -> el tiempo restante formateado
+
+# Formato usado cuando el contador SI tiene alias
+display-format-with-alias: "&e{alias} &7- &f{time}"
+# Formato usado cuando el contador NO tiene alias
+display-format-no-alias: "&f{time}"
+
+prefix: "&8[&bCountdown&8] &7"
+
+messages:
+  usage: "{prefix}&cUso: /countdown <bossbar|actionbar|both> <tiempo> [alias]  o  /countdown stop"
+  invalid-mode: "{prefix}&cModo invalido. Usa: bossbar, actionbar o both."
+  invalid-time: "{prefix}&cTiempo invalido. Formato: 1h5m10s (horas, minutos y/o segundos)."
+  time-too-long: "{prefix}&cEl tiempo maximo permitido es 24h."
+  time-zero: "{prefix}&cEl tiempo debe ser mayor a 0."
+  already-active: "{prefix}&cYa hay una cuenta atras activa. Usa /countdown stop para detenerla."
+  no-active: "{prefix}&cNo hay ninguna cuenta atras activa."
+  started: "{prefix}&aCuenta atras iniciada &7({mode})&a por &f{time}&a."
+  stopped: "{prefix}&eLa cuenta atras fue detenida."
+  finished: "{prefix}&6¡La cuenta atras &e{alias}&6 ha finalizado!"
+  finished-no-alias: "{prefix}&6¡La cuenta atras ha finalizado!"
+  no-permission: "{prefix}&cNo tienes permiso para usar este comando."
+  reloaded: "{prefix}&aConfig y lang recargados."
